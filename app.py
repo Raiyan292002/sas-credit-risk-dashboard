@@ -181,6 +181,7 @@ with left:
         fig_hist.add_vline(
             x=min_pd,
             line_dash="dash",
+            line_color="red",
             annotation_text=f"Threshold = {min_pd:.2f}",
             annotation_position="top left"
         )
